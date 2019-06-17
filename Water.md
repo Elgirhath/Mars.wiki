@@ -1,4 +1,3 @@
-# Water
 Water is one of the key ingredients to survive on Mars. The limited water supplies are stored in the capsule, but the survival requires the player to gather the water from under the surface of Mars. However the water is frozen and it lays far under the surface, so a series of **Water Collectors** will need to be placed as close to a water source as possible.
 
 Not everywhere on Mars water can be collected. Water sources can be found across the map, mostly in valleys and caves. Gathering water from the water source exhausts it so player must find another water source when that happens.

@@ -1,0 +1,3 @@
+To be able to build complicated devices, such as solar panels, water collectors and many more, the player will need to gather metals and other required components. There are plenty of ores to be mined, as stated in [this Wikipedia page](https://en.wikipedia.org/wiki/Ore_resources_on_Mars). The specialized machine will be present in the capsule (or in the hall) and will allow player to convert different types of rocks into materials. These materials can be then used at the crafting stations to build devices.
+
+Different types of rocks will be available to mine on Mars. The basic ones, spawning on the surface and other, accumulating more materials will be present in caves in forms of stalagtite or will be available to mine in specific, examined places.
